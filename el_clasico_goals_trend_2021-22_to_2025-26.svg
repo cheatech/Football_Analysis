@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  .title { font: 700 30px Arial, sans-serif; fill: #172033; }
+  .subtitle { font: 16px Arial, sans-serif; fill: #586174; }
+  .axis { font: 14px Arial, sans-serif; fill: #586174; }
+  .value { font: 700 15px Arial, sans-serif; fill: #172033; }
+  .legend { font: 16px Arial, sans-serif; fill: #172033; }
+  .foot { font: 12px Arial, sans-serif; fill: #667085; }
+</style>
+<text x="100" y="48" class="title">El Clásico: Goals by Season</text>
+<text x="100" y="76" class="subtitle">Barcelona vs Real Madrid • Competitive meetings • 2021–22 to 2025–26</text>
+
+<line x1="100" y1="555.0" x2="1030" y2="555.0" stroke="#e7eaf0" stroke-width="1"/>
+<text x="82" y="560.0" text-anchor="end" class="axis">0</text>
+<line x1="100" y1="480.0" x2="1030" y2="480.0" stroke="#e7eaf0" stroke-width="1"/>
+<text x="82" y="485.0" text-anchor="end" class="axis">3</text>
+<line x1="100" y1="405.0" x2="1030" y2="405.0" stroke="#e7eaf0" stroke-width="1"/>
+<text x="82" y="410.0" text-anchor="end" class="axis">6</text>
+<line x1="100" y1="330.0" x2="1030" y2="330.0" stroke="#e7eaf0" stroke-width="1"/>
+<text x="82" y="335.0" text-anchor="end" class="axis">9</text>
+<line x1="100" y1="255.0" x2="1030" y2="255.0" stroke="#e7eaf0" stroke-width="1"/>
+<text x="82" y="260.0" text-anchor="end" class="axis">12</text>
+<line x1="100" y1="180.0" x2="1030" y2="180.0" stroke="#e7eaf0" stroke-width="1"/>
+<text x="82" y="185.0" text-anchor="end" class="axis">15</text>
+<line x1="100" y1="105.0" x2="1030" y2="105.0" stroke="#e7eaf0" stroke-width="1"/>
+<text x="82" y="110.0" text-anchor="end" class="axis">18</text>
+<line x1="100" y1="105" x2="100" y2="555" stroke="#98a2b3"/>
+<line x1="100" y1="555" x2="1030" y2="555" stroke="#98a2b3"/>
+<text x="28" y="330.0" transform="rotate(-90 28 330.0)" text-anchor="middle" class="axis">Goals scored</text>
+<text x="100.0" y="587" text-anchor="middle" class="axis">2021–22</text>
+<text x="332.5" y="587" text-anchor="middle" class="axis">2022–23</text>
+<text x="565.0" y="587" text-anchor="middle" class="axis">2023–24</text>
+<text x="797.5" y="587" text-anchor="middle" class="axis">2024–25</text>
+<text x="1030.0" y="587" text-anchor="middle" class="axis">2025–26</text>
+<polyline points="100.0,380.0 332.5,380.0 565.0,455.0 797.5,155.0 1030.0,405.0" fill="none" stroke="#A50044" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="100.0" cy="380.0" r="7" fill="#A50044" stroke="#ffffff" stroke-width="2"/>
+<text x="100.0" y="363.0" text-anchor="middle" class="value">7</text>
+<circle cx="332.5" cy="380.0" r="7" fill="#A50044" stroke="#ffffff" stroke-width="2"/>
+<text x="332.5" y="363.0" text-anchor="middle" class="value">7</text>
+<circle cx="565.0" cy="455.0" r="7" fill="#A50044" stroke="#ffffff" stroke-width="2"/>
+<text x="565.0" y="438.0" text-anchor="middle" class="value">4</text>
+<circle cx="797.5" cy="155.0" r="7" fill="#A50044" stroke="#ffffff" stroke-width="2"/>
+<text x="797.5" y="138.0" text-anchor="middle" class="value">16</text>
+<circle cx="1030.0" cy="405.0" r="7" fill="#A50044" stroke="#ffffff" stroke-width="2"/>
+<text x="1030.0" y="388.0" text-anchor="middle" class="value">6</text>
+<polyline points="100.0,430.0 332.5,330.0 565.0,330.0 797.5,380.0 1030.0,455.0" fill="none" stroke="#1D4ED8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="100.0" cy="430.0" r="7" fill="#1D4ED8" stroke="#ffffff" stroke-width="2"/>
+<text x="100.0" y="453.0" text-anchor="middle" class="value">5</text>
+<circle cx="332.5" cy="330.0" r="7" fill="#1D4ED8" stroke="#ffffff" stroke-width="2"/>
+<text x="332.5" y="353.0" text-anchor="middle" class="value">9</text>
+<circle cx="565.0" cy="330.0" r="7" fill="#1D4ED8" stroke="#ffffff" stroke-width="2"/>
+<text x="565.0" y="353.0" text-anchor="middle" class="value">9</text>
+<circle cx="797.5" cy="380.0" r="7" fill="#1D4ED8" stroke="#ffffff" stroke-width="2"/>
+<text x="797.5" y="403.0" text-anchor="middle" class="value">7</text>
+<circle cx="1030.0" cy="455.0" r="7" fill="#1D4ED8" stroke="#ffffff" stroke-width="2"/>
+<text x="1030.0" y="478.0" text-anchor="middle" class="value">4</text>
+<line x1="365" y1="615" x2="405" y2="615" stroke="#A50044" stroke-width="4"/>
+<circle cx="385" cy="615" r="6" fill="#A50044"/>
+<text x="415" y="620" class="legend">Barcelona</text>
+<line x1="590" y1="615" x2="630" y2="615" stroke="#1D4ED8" stroke-width="4"/>
+<circle cx="610" cy="615" r="6" fill="#1D4ED8"/>
+<text x="640" y="620" class="legend">Real Madrid</text>
+<text x="100" y="658" class="foot">Source: season-by-season competitive head-to-head results; includes league, Copa del Rey and Supercopa matches.</text>
+</svg>
